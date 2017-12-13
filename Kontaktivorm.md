@@ -1,0 +1,1 @@
+Kontaktivormi jaoks on lehel kasutatud Contact Form 7 pluginat. Selle abil saab valida vormile sobivad väljad ja kui on seadistatud, siis samasse lisada recaptcha.
