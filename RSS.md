@@ -1,0 +1,1 @@
+See on võimalik sisse lülitada widgetite alt, asub META osas.
