@@ -1,0 +1,1 @@
+Teema juures oli otsing olemas. See tuli sisse lülitada (Appearance --> Widgets) ja lehele paigutada.
