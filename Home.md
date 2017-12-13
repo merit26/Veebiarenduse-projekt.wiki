@@ -1,1 +1,1 @@
-Welcome to the Veebiarenduse-projekt wiki!
+Siin lehel on kirjas, kuidas valmis paist.net leht.
