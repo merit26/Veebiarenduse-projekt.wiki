@@ -1,0 +1,2 @@
+404 error page kasutab pluginat 404page - your smart custom 404 error page.
+Selle abil on võimalik välja vahetada vaikimisi 404-leht. Uue lehe sain ise teha, kuid lisaks lehele, tuleb ära muuta ka permalingi kuju, selle abil tuvastab süsteem lehe, mida kasutada.
