@@ -1,1 +1,2 @@
-Siin on kirjeldused töödest lehel paist.net
+Fotoalbum paist.net on tehtud Envira Gallery abiga.
+Piltidele on lisatud nimed ja metaandmed.
