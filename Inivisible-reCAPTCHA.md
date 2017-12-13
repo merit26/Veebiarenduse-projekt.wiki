@@ -1,0 +1,2 @@
+Selle plugina lisamisel tuleb lehelt https://www.google.com/recaptcha/admin hankida endale site key ja secret key.
+Need oma lehele (Contact-->Integration) lisades ongi vormil vajalik reCAPTCHA olemas ja seda sab vormil kasutada.
